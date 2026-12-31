@@ -3,9 +3,8 @@
 > 作者：**w悠扬w**（网名）｜初版 2026-12-27｜v0.1.1 许可与 PDF 同步版 2026-12-31
 > 所属研究路线：**脉冲式发育神经林（Pulse-Developmental Neural Forest）**（本仓库为该路线公开的早期原型底座 v0.1 系列；后续自进化机制与内部工程版未包含在本仓库中）。
 
-<!-- 拿到 Zenodo DOI 后，把下面两行的注释去掉并替换 XXXXXXX 即可显示 DOI 徽章：
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+<!-- Zenodo 代码归档（2026-12-31）：Concept DOI 指向所有版本；v0.1.1 版本 DOI 见下 -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25836561.svg)](https://doi.org/10.5281/zenodo.25836561)
 
 > 一个不走反向传播 / Transformer 梯度训练路线、探索**结构自组织生长 + 记忆分区 + 自学习判决 + 达标收工 + 局部可塑性**的 3D 脉冲神经网络（SNN）研究原型。
 > 内部代号：发育遮蔽。本仓库为**阶段性公开精选版**：只开放经过严格对照验证的法则报告与最小复现代码，保留完整试错过程与内部工程文件。
@@ -48,7 +47,7 @@ python run_reproduce.py
 - `requirements.txt`：依赖（仅 numpy）
 - `LICENSE` / `LICENSES/`：Apache License 2.0（代码）与 CC BY 4.0（文档）许可全文
 - `NOTICE`：版权归属、AI 协作披露与许可适用说明
-- `CITATION.cff`：引用信息（作者 w悠扬w，license 已改为 Apache-2.0；DOI 待 Zenodo 归档后回填）
+- `CITATION.cff`：引用信息（作者 w悠扬w，Apache-2.0，已回填 Zenodo Concept DOI `10.5281/zenodo.25836561`）
 - `修订说明_2026-12-27.md`：初版发布前修订注记（署名、口径、硬编码路径修复；保留作历史记录）
 - `许可变更说明_2026-12-31.md`：v0.1.1 协议调整（MIT → Apache-2.0 / CC BY 4.0）、PDF 同步更新与历史快照说明
 - `MANIFEST_PUBLIC.sha256`：本公开包全部文件的 SHA-256 校验清单
@@ -60,5 +59,6 @@ python run_reproduce.py
 - **代码**（`run_reproduce.py` 与 `code/` 下全部脚本）：采用 **Apache License 2.0**（见 `LICENSE`），包含明确的专利授权条款，允许使用、修改、再分发与商业使用，须保留版权与许可声明。
 - **文档与技术报告**（`README.md`、`技术报告_公开版.md/.pdf` 及其他说明文档）：采用 **CC BY 4.0**（见 `LICENSES/CC-BY-4.0.txt`），允许自由分享与改编，须署名作者 **w悠扬w** 并注明来源链接/DOI。
 - **历史版本许可说明**：2026-12-27 首次公开的初版提交采用 MIT 许可证；按开源授权规则，已公开的历史快照仍可由获得者按 MIT 继续使用。自 `v0.1.1`（2026-12-31）起的新版本按上述 Apache-2.0（代码）与 CC BY 4.0（文档）授权，详见 `许可变更说明_2026-12-31.md`。
+- **Zenodo 代码归档**：Concept DOI（推荐引用，指向所有版本）[10.5281/zenodo.25836561](https://doi.org/10.5281/zenodo.25836561)；本版本 `v0.1.1` 的版本 DOI [10.5281/zenodo.25836562](https://doi.org/10.5281/zenodo.25836562)。
 
-作者保留未公开的完整内部框架、后续自进化核心机制、未公开实验权重与非公开原话记录的所有权利。欢迎复现、批评指正与引用；引用时请注明作者 **w悠扬w**，并附本仓库链接及 Zenodo DOI（归档后填写）。
+作者保留未公开的完整内部框架、后续自进化核心机制、未公开实验权重与非公开原话记录的所有权利。欢迎复现、批评指正与引用；引用时请注明作者 **w悠扬w**，并附本仓库链接及 Zenodo Concept DOI：[10.5281/zenodo.25836561](https://doi.org/10.5281/zenodo.25836561)。

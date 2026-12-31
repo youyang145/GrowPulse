@@ -8,5 +8,5 @@ license: "Apache-2.0"
 repository-code: "https://github.com/youyang145/GrowPulse"
 url: "https://github.com/youyang145/GrowPulse"
 # 首次公开日期为 2026-12-27（初版协议为 MIT）；v0.1.1（2026-12-31）起代码改用 Apache-2.0、文档 CC BY 4.0。
-# 拿到 Zenodo DOI 后，取消下一行注释并填入真实 DOI（建议填 concept DOI，跨版本不变）：
-# doi: "10.5281/zenodo.XXXXXXX"
+# Zenodo 代码归档 Concept DOI（指向所有版本；v0.1.1 版本 DOI 为 10.5281/zenodo.25836562）
+doi: "10.5281/zenodo.25836561"
