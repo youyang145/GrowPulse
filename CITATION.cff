@@ -10,3 +10,7 @@ url: "https://github.com/youyang145/GrowPulse"
 # 首次公开日期为 2026-12-27（初版协议为 MIT）；v0.1.1（2026-12-31）起代码改用 Apache-2.0、文档 CC BY 4.0。
 # Zenodo 代码归档 Concept DOI（指向所有版本；v0.1.1 版本 DOI 为 10.5281/zenodo.25836562）
 doi: "10.5281/zenodo.25836561"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25836771"
+    description: "GrowPulse 技术报告（公开精选版 v0.1.1；CC BY 4.0；未经同行评审）"
