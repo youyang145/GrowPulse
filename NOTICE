@@ -1,0 +1,23 @@
+GrowPulse — Developmental Spiking Neural Network Prototype
+Copyright 2026 w悠扬w (GitHub: https://github.com/youyang145)
+
+Initiated and directed by w悠扬w, who defined the overall principles, core
+mechanisms and key research decisions. Multiple AI model collaborators
+(including DeepSeek V4.1 Flash, HY4 Flash, Kimi K3.2 Flash, and execution
+models) assisted with code implementation, experiments and drafting.
+
+Licensing:
+- Source code (*.py and scripts): Licensed under the Apache License, Version 2.0
+  (the full text is in LICENSE and LICENSES/Apache-2.0.txt).
+- Documentation and technical reports (README.md, *.md, *.pdf): Licensed under
+  the Creative Commons Attribution 4.0 International License (CC BY 4.0,
+  full text in LICENSES/CC-BY-4.0.txt; legal summary: https://creativecommons.org/licenses/by/4.0/).
+
+Versioning note:
+Versions prior to v0.1.1 (specifically the initial 2026-12-27 public commit tagged
+or referenced as MIT) were released under the MIT License and remain governed by
+MIT for those historical snapshots. Starting with v0.1.1 (2026-12-31), source code
+is licensed under Apache-2.0 and documentation under CC-BY-4.0.
+
+No trademark rights are granted. "GrowPulse" name attribution is appreciated
+when redistributing modified versions (see NOTICE preservation in Apache-2.0 §4(d)).

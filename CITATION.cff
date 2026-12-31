@@ -2,7 +2,11 @@ cff-version: 1.2.0
 title: "GrowPulse: A Developmental Spiking Neural Network Prototype Framework with Self-Learned Arbitration and Rule Discovery"
 authors:
   - name: "w悠扬w"
-# 发布到 GitHub/Zenodo 后取消下一行注释并填写 DOI：
-# doi: 10.5281/zenodo.XXXXXXX
-date-released: 2026-12-27
-license: "MIT"
+version: "0.1.1"
+date-released: "2026-12-31"
+license: "Apache-2.0"
+repository-code: "https://github.com/youyang145/GrowPulse"
+url: "https://github.com/youyang145/GrowPulse"
+# 首次公开日期为 2026-12-27（初版协议为 MIT）；v0.1.1（2026-12-31）起代码改用 Apache-2.0、文档 CC BY 4.0。
+# 拿到 Zenodo DOI 后，取消下一行注释并填入真实 DOI（建议填 concept DOI，跨版本不变）：
+# doi: "10.5281/zenodo.XXXXXXX"
